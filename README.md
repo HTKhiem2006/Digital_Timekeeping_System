@@ -1,2 +1,7 @@
 # Digital_Timekeeping_System
-This project involves designing and implementing a digital clock with integrated alarm and countdown timer functions using digital integrated circuits (ICs).  The system displays real-time hours, minutes, and seconds, while allowing users to configure an alarm and set a countdown timer.
+
+## Mô tả dự án
+- Đây là sản phẩm của môn học Dự án kỹ thuật lớp thầy Ths. Nguyễn Văn Chiến. Vai trò của mình là Thiết kế mạch in PCB trên phần mềm Altium và thiết kế vỏ 3D trên phần mềm FreeCAD.
+- Điểm số đạt được:
+- Nhận xét của thầy:
+- Xem chi tiết quá trình thực hiện tại:
